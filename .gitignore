@@ -1,0 +1,13 @@
+# Real plant data must never be committed
+data/
+*.xlsx
+*.xls
+*.csv
+!samples/*.csv
+config/plant.json
+.env
+
+# System
+.DS_Store
+node_modules/
+__pycache__/
