@@ -1,0 +1,39 @@
+{
+  "plant": {
+    "name": "Demo Mini Refinery",
+    "country": "KZ",
+    "capacity_tpy": 60000,
+    "units": { "volume": "m3", "mass": "t", "temperature": "C" }
+  },
+  "products": [
+    { "id": "crude", "name_ru": "Нефть", "name_en": "Crude oil", "density_default": 0.850 },
+    { "id": "naphtha", "name_ru": "Нафта", "name_en": "Naphtha", "density_default": 0.720 },
+    { "id": "marine_fuel", "name_ru": "Судовое топливо", "name_en": "Marine fuel", "density_default": 0.860 },
+    { "id": "fuel_oil", "name_ru": "Мазут", "name_en": "Fuel oil (mazut)", "density_default": 0.940 }
+  ],
+  "tank_groups": [
+    {
+      "id": "rvs",
+      "name_ru": "Нефтебаза (РВС)",
+      "type": "vertical",
+      "tanks": [
+        { "id": "RVS-1", "capacity_m3": 1000, "product": "crude" },
+        { "id": "RVS-2", "capacity_m3": 2000, "product": "crude" },
+        { "id": "RVS-3", "capacity_m3": 2000, "product": "fuel_oil" },
+        { "id": "RVS-4", "capacity_m3": 2000, "product": "marine_fuel" },
+        { "id": "RVS-5", "capacity_m3": 2000, "product": "naphtha" }
+      ]
+    },
+    {
+      "id": "rgs",
+      "name_ru": "Промежуточные ёмкости (РГС)",
+      "type": "horizontal",
+      "note": "Product waits here for lab approval before transfer to the tank farm",
+      "tanks": [
+        { "id": "RGS-1", "capacity_m3": 50, "product": "naphtha" },
+        { "id": "RGS-2", "capacity_m3": 50, "product": "naphtha" },
+        { "id": "RGS-3", "capacity_m3": 50, "product": "marine_fuel" }
+      ]
+    }
+  ]
+}
